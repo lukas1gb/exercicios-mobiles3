@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Cliques</title>
+    <style>
+        /* CSS: Estilização e Efeitos */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e5e7eb;
+        }
+
+        .card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            min-width: 200px;
+        }
+
+        #numero {
+            font-size: 6rem;
+            font-weight: bold;
+            color: #1d4ed8; /* Azul em destaque */
+            margin: 0 0 1.5rem 0;
+            display: block;
+        }
+
+        button {
+            background-color: #1d4ed8;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease; /* Transição para o hover */
+        }
+
+        /* Hover Effect solicitado */
+        button:hover {
+            background-color: #1e40af;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(29, 78, 216, 0.3);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <span id="numero">0</span>
+        <button id="btn">Incrementar</button>
+    </div>
+
+    <script>
+        // JS: Lógica de incremento
+        const display = document.getElementById('numero');
+        const botao = document.getElementById('btn');
+        
+        let contador = 0;
+
+        botao.addEventListener('click', () => {
+            contador++; // Incrementa o valor
+            display.textContent = contador; // Atualiza a tela
+        });
+    </script>
+
+</body>
+</html>
+
